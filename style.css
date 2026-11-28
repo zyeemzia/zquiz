@@ -1,5 +1,7 @@
 /* Form controls use the page font; browsers otherwise fall back to Arial. */
 button, input, select, textarea { font-family: inherit; }
+/* Small print never drops below 12px on screen. */
+small { font-size: max(12px, .85em); }
 :root{--bg:#120b2e;--bg2:#1d1247;--card:rgba(255,255,255,.08);--line:rgba(255,255,255,.16);--ink:#fff;--mut:#c9c2ea;--acc:#7c4dff;--acc2:#00e5c3;--a:#ff5470;--b:#7c4dff;--c:#00b8a9;--d:#f59e0b;--good:#22c55e;--bad:#ef4444;--blob1:#7c4dff;--blob2:#ff5470;--blob3:#00e5c3}
 [data-theme=neon]{--bg:#05060f;--bg2:#0d1024;--acc:#00e5ff;--acc2:#ff2bd6;--blob1:#00e5ff;--blob2:#ff2bd6;--blob3:#5dff5d}
 [data-theme=sunrise]{--bg:#3a0f2e;--bg2:#5a1a3a;--acc:#ff7a45;--acc2:#ffd166;--blob1:#ff7a45;--blob2:#ffd166;--blob3:#ff4d8d}
